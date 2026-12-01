@@ -29,6 +29,6 @@ Default admin login: `admin` / `wildpath-admin`
 
 ## Deploy
 
-- **GitHub:** `https://github.com/shemagithub/wildpath`
-- **Vercel:** hosts the Vite frontend (SPA rewrites in `vercel.json`)
-- Booking/contact forms call the API via `VITE_API_URL` when set in Vercel env
+- **GitHub:** https://github.com/shemagithub/wildpath
+- **Live site (Vercel):** https://wildpath-rust.vercel.app
+- Frontend SPA is deployed from this repo; set `VITE_API_URL` in Vercel if you host the MySQL API elsewhere for bookings/contact
